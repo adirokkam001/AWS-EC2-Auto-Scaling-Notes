@@ -1,4 +1,4 @@
-# 6. AWS EC2 Auto Scaling ⭐⭐⭐⭐⭐
+# AWS EC2 Auto Scaling
 
 ## Amazon EC2 Auto Scaling
 
